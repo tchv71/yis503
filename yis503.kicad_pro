@@ -415,19 +415,28 @@
         "filename": "yis503.kicad_sch",
         "name": "",
         "uuid": "60da4095-08ab-46e1-8c9c-6c7b9e1d5108"
+      },
+      {
+        "filename": "лист_2.kicad_sch",
+        "name": "Лист 2",
+        "uuid": "89b3ddd1-c7fb-45ac-aaf6-4724b70eddd5"
       }
     ],
-    "used_designators": "#FLG1-4,#PWR1-54",
+    "used_designators": "RL301,R301-310,R328-340,R343,R345-348,R351-352,R354,L301,CR302,IC308,IC313,IC316,IC320,IC330,IC333-338,RA302,RA305,RA311-312,TC301,#FLG1-5,Q301-303,Q306-310,D301-306,#PWR1-109,SW301,C313,C319,C352,C354-356,C361,C363,C366-367,CN305-307,CN310-311,CN315",
     "variants": []
   },
   "sheets": [
     [
       "60da4095-08ab-46e1-8c9c-6c7b9e1d5108",
       ""
+    ],
+    [
+      "89b3ddd1-c7fb-45ac-aaf6-4724b70eddd5",
+      "Лист 2"
     ]
   ],
   "text_variables": {
-    "DOCUMENTNAME": "Sheet1.SCHDOC",
+    "DOCUMENTNAME": "Sheet2.SCHDOC",
     "DOCUMENTNUMBER": "Yamaha YIS503IIIR",
     "SHEETTOTAL": "3"
   },
